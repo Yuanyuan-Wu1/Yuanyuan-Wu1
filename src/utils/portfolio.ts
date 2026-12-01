@@ -286,7 +286,7 @@ export const projectsSection: ProjectsSectionType = {
     },
     {
       id: getId(),
-      name: "Seattle Airbnb Web Application",
+      name: "Voyage Web Application",
       url: "",
       repo: "https://github.com/Yuanyuan-Wu1/Voyage-Web-Application.git",
       img: "/voyage.png",
