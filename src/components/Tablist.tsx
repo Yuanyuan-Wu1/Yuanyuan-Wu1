@@ -53,9 +53,13 @@ const Tablist = ({ experiences }: Props) => {
         <div className="space-y-2">
           <h3 className="text-xl font-semibold text-gray-900 dark:text-white capitalize">
             {role}{' '}
-            <Link href={companyUrl} target="_blank" className="text-accent hover:text-accent/80 transition-colors">
-              @{company}
-            </Link>
+            {companyUrl ? (
+              <Link href={companyUrl} target="_blank" className="text-accent hover:text-accent/80 transition-colors">
+                @{company}
+              </Link>
+            ) : (
+              <span className="text-accent">@{company}</span>
+            )}
           </h3>
           <p className="text-sm font-mono text-gray-600 dark:text-gray-400 capitalize flex items-center gap-2">
             <span className="w-2 h-2 bg-accent rounded-full"></span>
