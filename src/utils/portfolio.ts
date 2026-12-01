@@ -28,7 +28,6 @@ export const socialLinks: StringKeyValueType = {
 export const author = {
   name: 'Yuanyuan Wu',
   email: 'yuanyuanwu2024@gmail.com',
-  phone: '425-435-0107'
 };
 
 export const seoData = {
@@ -78,8 +77,8 @@ export const heroSection: HeroSectionType = {
   subtitle: "Hello  👋, I'm ",
   title: 'Yuanyuan Wu.',
   tagline: 'AI + Full-Stack Developer',
-  description: 'AI-driven Full-Stack Development with familiarity in Java and Python, passionate about building scalable and robust applications.',
-  specialText: "Master's Student @ Northeastern University",
+  description: 'AI-driven Full-Stack Development with Java/Spring Boot, Python, and React/Next.js, passionate about building scalable and robust applications.',
+  specialText: "M.S. Computer Science, Northeastern University (Dec 2025)",
 
   cta: {
     title: 'see my resume',
@@ -118,11 +117,11 @@ export const aboutSection: AboutSectionType = {
       },
       {
         category: 'AI/ML',
-        skills: ['OpenAI API', 'LLM Integration', 'Whisper AI', 'PyTorch'],
+        skills: ['OpenAI API', 'LLM Integration', 'Whisper AI'],
       },
       {
         category: 'Databases & Data Streaming',
-        skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis', 'WebSockets'],
+        skills: ['MySQL', 'PostgreSQL', 'MongoDB', 'WebSockets'],
       },
       {
         category: 'DevOps & Cloud',
@@ -155,7 +154,7 @@ export const skillsSection: SkillsSectionType = {
         'Building end-to-end applications with integrated AI/LLM capabilities (e.g., OpenAI, Whisper).',
         'Developing responsive and dynamic UIs with React, Next.js, and Redux for complex applications.',
         'Architecting scalable backend services and RESTful APIs using Node.js/Express and Java/Spring Boot.',
-        'Implementing real-time communication features using WebSockets and message brokers like Redis.',
+        'Implementing real-time communication features using WebSockets.',
       ],
       softwareSkills: [
         { name: 'React', icon: 'logos:react' },
@@ -177,7 +176,7 @@ export const skillsSection: SkillsSectionType = {
       points: [
         'Designing and implementing complete CI/CD pipelines from scratch using tools like GitHub Actions.',
         'Containerizing applications with Docker for consistent development and deployment environments.',
-        'Deploying and managing services on Kubernetes, including configuration of Ingress, PV, and HPA.',
+        'Deploying services on a local Kubernetes cluster (minikube).',
         'Building and scaling infrastructure on cloud platforms like AWS and Render.',
       ],
       softwareSkills: [
@@ -201,11 +200,24 @@ export const experienceSection: ExperienceSectionType = {
     {
       company: 'EZASPIE',
       companyUrl: 'https://ezaspie.ai/',
+      role: 'Software Engineer',
+      started: 'Sep 2025',
+      upto: 'Dec 2025',
+      tasks: [
+        'Contributed to an AI website generator using GPT-4o-mini, producing structured JSON with 8 page components.',
+        'Built an SMS lead-intake assistant with Twilio and OpenAI, using a 6-step state machine stored in MongoDB.',
+        'Implemented Stripe payments with webhook verification and idempotency checks to prevent duplicate charges.',
+        'Built a leads export feature (CSV) and a start-a-chat modal aligned to Figma designs.',
+      ],
+    },
+    {
+      company: 'EZASPIE',
+      companyUrl: 'https://ezaspie.ai/',
       role: 'Software Engineering Intern',
       started: 'June 2025',
       upto: 'Aug 2025',
       tasks: [
-        'Contributed to the core AI communication engine by implementing backend features in Node.js/Express.js, integrating OpenAI GPT and Twilio APIs to enable intelligent, automated voice and SMS support systems.',
+        'Contributed to the core AI communication engine by implementing backend features in Node.js/Express.js, integrating OpenAI GPT and Twilio APIs to enable intelligent, automated SMS support systems.',
         'Developed and implemented full-stack features for an AI-powered SaaS platform, translating Figma designs into responsive React/Next.js components and ensuring seamless integration with backend services.',
         'Improved API performance and reliability by diagnosing and resolving backend routing conflicts, and contributed to data model integrity by proposing and assisting with Mongoose schema optimizations.',
         'Actively participated in the end-to-end development lifecycle, from debugging and cross-browser testing to collaborating effectively in a fast-paced, async environment within a complex cloud stack (AWS, Docker).',
@@ -253,8 +265,8 @@ export const projectsSection: ProjectsSectionType = {
       url: "https://aquamarine-croquembouche-7d27fa.netlify.app/tuiter/homescreen/",
       repo: "",
       img: "/tuiter.png",
-      year: 2022,
-      tags: ["React.js", "Node.js", "MongoDB", "Bootstrap", "Redux", "JWT"],
+      year: 2023,
+      tags: ["React.js", "Node.js", "MongoDB", "Bootstrap", "Redux"],
     },
     {
       id: getId(),

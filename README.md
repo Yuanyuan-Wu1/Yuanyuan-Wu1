@@ -1,24 +1,26 @@
 <h1 align="center">Hi 👋, I'm Yuanyuan Wu</h1>
-<h3 align="center">Full-Stack Development with familiarity in Java and Python, passionate about building scalable and robust applications.</h3>
+<h3 align="center">Software Engineer | M.S. Computer Science, Northeastern University (Dec 2025) | Java/Spring Boot · Python · React/Next.js</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yuanyuan-wu1&label=Profile%20views&color=0e75b6&style=flat" alt="yuanyuan-wu1" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yuanyuan-wu1" alt="yuanyuan-wu1" /></a> </p>
 
-- 🔭 I’m currently working on [CI/CD pipelines Visualization Tool](https://pypi.org/project/t5_grp/)
+### Experience
+**Software Engineer | EZASPIE**  
+*AI-Full Stack Development · Remote · Sep 2025 - Dec 2025*
 
-- 🌱 I'm currently learning **Docker\Kubernetes\REST**
+- Contributed to an AI website generator using GPT-4o-mini, producing structured JSON with 8 page components
+- Built an SMS lead-intake assistant with Twilio and OpenAI, using a 6-step state machine stored in MongoDB
+- Implemented Stripe payments with webhook verification and idempotency checks to prevent duplicate charges
+- Built a leads export feature (CSV) and a start-a-chat modal aligned to Figma designs
 
-### Internship Experience
 **Software Engineering Intern | EZASPIE**  
 *AI-Full Stack Development · Remote · Jun 2025 - Aug 2025*
 
-- Developing AI communication core: LLM integration (OpenAI/Replicate) + Twilio Voice/SMS systems
+- Developing AI communication core: LLM integration (OpenAI) + Twilio SMS systems
 - Full-stack implementation: React frontend (Figma → production components) + Node.js backend (BI dashboard logic)
-- Engineering ownership: End-to-end debugging/testing (cross-device compatibility) + async collaboration
-- Key stack: OpenAI API · React · Node.js · Twilio · Figma · Jest/Puppeteer
-
-- 👯 I’m looking to collaborate on **Implementing a CI/CD system**
+- Engineering ownership: End-to-end debugging + async collaboration
+- Key stack: OpenAI API · React · Node.js · Twilio · Figma
 
 - 👨‍💻 All of my projects are available at [https://yuanyuan-wu.vercel.app/](https://yuanyuan-wu.vercel.app/)
 
