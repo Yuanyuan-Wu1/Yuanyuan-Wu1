@@ -305,7 +305,7 @@ export const projectsSection: ProjectsSectionType = {
       id: getId(),
       name: "AI Connect Four Game",
       url: "",
-      repo: "",
+      repo: "https://github.com/Yuanyuan-Wu1/Connect_Four_Game.git",
       img: "/project-cntfour.jpg",
       year: 2021,
       tags: ["Python", "Processing", "AI", "Game Development"],
