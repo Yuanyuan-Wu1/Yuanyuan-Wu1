@@ -263,7 +263,7 @@ export const projectsSection: ProjectsSectionType = {
       id: getId(),
       name: "Social Media Website",
       url: "https://aquamarine-croquembouche-7d27fa.netlify.app/tuiter/homescreen/",
-      repo: "",
+      repo: "https://github.com/Yuanyuan-Wu1/Social-Media-Website.git",
       img: "/tuiter.png",
       year: 2023,
       tags: ["React.js", "Node.js", "MongoDB", "Bootstrap", "Redux"],
