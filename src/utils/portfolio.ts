@@ -309,6 +309,14 @@ export const projectsSection: ProjectsSectionType = {
       img: "/project-cntfour.jpg",
       year: 2021,
       tags: ["Python", "Processing", "AI", "Game Development"],
+    },
+    {
+      id: getId(),
+      name: "Kangaroo Math Lab",
+      url: "https://kangaroo-math-lab.vercel.app/",
+      repo: "",
+      year: 2026,
+      tags: ["Next.js", "React"],
     }
   ],
 };
