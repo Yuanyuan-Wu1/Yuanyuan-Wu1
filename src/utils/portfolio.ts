@@ -272,7 +272,7 @@ export const projectsSection: ProjectsSectionType = {
       id: getId(),
       name: "Dash Bot",
       url: "",
-      repo: "",
+      repo: "https://github.com/Yuanyuan-Wu1/Dash-Bot.git",
       img: "/Dash-Bot.png",  // 作为视频封面图
       videoUrl: "https://www.youtube.com/embed/cVOmJRHzG6k",
       year: 2022,
