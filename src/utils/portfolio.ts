@@ -287,8 +287,8 @@ export const projectsSection: ProjectsSectionType = {
     {
       id: getId(),
       name: "Seattle Airbnb Web Application",
-      url: "http://167.234.209.20:8080/voyage",
-      repo: "https://github.com/Yuanyuan-Wu1/Seattle-Airbnb-Web-Application.git",
+      url: "",
+      repo: "https://github.com/Yuanyuan-Wu1/Voyage-Web-Application.git",
       img: "/voyage.png",
       year: 2021,
       tags: [
