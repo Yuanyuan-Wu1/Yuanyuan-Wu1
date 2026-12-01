@@ -199,7 +199,7 @@ export const experienceSection: ExperienceSectionType = {
   experiences: [
     {
       company: 'EZASPIE',
-      companyUrl: '',
+      companyUrl: 'https://web.archive.org/web/20250814071638/http://ezaspie.ai/',
       role: 'Software Engineer',
       started: 'Sep 2025',
       upto: 'Dec 2025',
@@ -212,7 +212,7 @@ export const experienceSection: ExperienceSectionType = {
     },
     {
       company: 'EZASPIE',
-      companyUrl: '',
+      companyUrl: 'https://web.archive.org/web/20250814071638/http://ezaspie.ai/',
       role: 'Software Engineering Intern',
       started: 'June 2025',
       upto: 'Aug 2025',
