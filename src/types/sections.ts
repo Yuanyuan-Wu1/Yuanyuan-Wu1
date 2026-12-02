@@ -21,6 +21,8 @@ export interface HeroSectionType extends Section {
   tagline: string;
   description?: string;
   specialText?: string;
+  chips?: string[];
+  ctas?: CTAType[];
   // company?: string;
   // companyUrl?: string;
   cta?: CTAType & {
@@ -75,4 +77,17 @@ export interface SocialSectionType {
 
 export interface FooterSectionType extends Section {
   link: string;
+}
+
+export interface NowSectionType extends Section {
+  updated: string;
+  items: { label: string; status: string; text: string }[];
+}
+
+export interface ExploreSectionType extends Section {
+  items: { label: string; target: string; url: string; external?: boolean }[];
+}
+
+export interface PrinciplesSectionType extends Section {
+  items: { heading: string; text: string }[];
 }

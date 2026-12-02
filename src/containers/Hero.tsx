@@ -6,8 +6,16 @@ import { heroSection } from '../utils/portfolio';
 import { slideUp } from '../animations';
 
 const Hero = () => {
-  const { cta, subtitle, title, tagline, description, specialText } =
-    heroSection;
+  const {
+    cta,
+    ctas,
+    chips,
+    subtitle,
+    title,
+    tagline,
+    description,
+    specialText,
+  } = heroSection;
 
   const windowWidth = useWindowWidth();
   const md = getBreakpointsWidth('md');
@@ -67,7 +75,40 @@ const Hero = () => {
         {specialText}
       </motion.p>
 
-      {cta && (
+      {chips && (
+        <motion.ul
+          variants={slideUp({ delay: getAnimationDelay(4.5) })}
+          initial="hidden"
+          animate="show"
+          className="flex flex-wrap gap-2"
+        >
+          {chips.map((chip) => (
+            <li
+              key={chip}
+              className="px-3 py-1 text-xs font-mono rounded-full border border-accent/40 text-accent"
+            >
+              {chip}
+            </li>
+          ))}
+        </motion.ul>
+      )}
+
+      {ctas && (
+        <motion.div
+          variants={slideUp({ delay: getAnimationDelay(5) })}
+          initial="hidden"
+          animate="show"
+          className="flex flex-wrap gap-4 mt-5 xs:mt-8"
+        >
+          {ctas.map(({ title: label, url, sameTab }) => (
+            <Button key={label} size="lg" type="link" href={url} sameTab={sameTab}>
+              {label}
+            </Button>
+          ))}
+        </motion.div>
+      )}
+
+      {!ctas && cta && (
         <Button
           size="lg"
           type="link"
