@@ -18,7 +18,9 @@ export type CTAType = {
 export type ExperienceType = {
   role: string;
   company: string;
-  companyUrl: string;
+  companyUrl?: string;
+  /** Sidebar tab label; defaults to company */
+  tabLabel?: string;
   started: Date | string;
   upto: Date | 'present' | string;
   tasks: string[];
@@ -34,6 +36,11 @@ export interface ProjectType {
   videoUrl?: string;
   year: number;
   tags: string[];
+  /** Case-study fields: what hurt, what I built, and the key mechanism */
+  friction?: string;
+  system?: string;
+  mechanism?: string;
+  note?: string;
 }
 
 export interface ProjectsSectionType {

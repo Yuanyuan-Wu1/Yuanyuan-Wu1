@@ -31,14 +31,14 @@ const Tablist = ({ experiences }: Props) => {
     <div className="flex flex-col sm:flex-row text-sm md:text-base gap-6 md:gap-10 min-h-[250px]">
       {/* Sidebar */}
       <div className="font-mono text-xs sm:text-sm relative flex justify-start sm:flex-col overflow-scroll sm:overflow-auto sm:min-w-[150px]">
-        {experiences.map(({ company }, i) => (
+        {experiences.map(({ company, tabLabel }, i) => (
           <button
             key={getId()}
             className={`h-10 min-w-[120px] sm:w-auto sm:px-5 sm:!text-left capitalize hover:bg-accent-light hover:text-accent focus:outline-none focus:bg-accent-light focus:text-accent ${i === activeExperience ? 'text-accent' : ''
               }`}
             onClick={() => setActiveExperience(i)}
           >
-            {company}
+            {tabLabel ?? company}
           </button>
         ))}
         {/* Slider */}
@@ -53,9 +53,13 @@ const Tablist = ({ experiences }: Props) => {
         <div className="space-y-2">
           <h3 className="text-xl font-semibold text-gray-900 dark:text-white capitalize">
             {role}{' '}
-            <Link href={companyUrl} target="_blank" className="text-accent hover:text-accent/80 transition-colors">
-              @{company}
-            </Link>
+            {companyUrl ? (
+              <Link href={companyUrl} target="_blank" className="text-accent hover:text-accent/80 transition-colors">
+                @{company}
+              </Link>
+            ) : (
+              <span className="text-accent">@{company}</span>
+            )}
           </h3>
           <p className="text-sm font-mono text-gray-600 dark:text-gray-400 capitalize flex items-center gap-2">
             <span className="w-2 h-2 bg-accent rounded-full"></span>

@@ -10,6 +10,9 @@ import Experience from './Experience';
 import SocialLinks from './SocialLinks';
 import Projects from './Projects';
 import Layout from './Layout';
+import Now from './Now';
+import Explore from './Explore';
+import Principles from './Principles';
 
 export {
   Navbar,
@@ -24,4 +27,7 @@ export {
   SocialLinks,
   Projects,
   Layout,
+  Now,
+  Explore,
+  Principles,
 };

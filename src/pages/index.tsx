@@ -8,6 +8,9 @@ import {
   Contact,
   Projects,
   Layout,
+  Now,
+  Explore,
+  Principles,
 } from '../containers';
 import { seoData } from '../utils/portfolio';
 
@@ -17,10 +20,13 @@ const Home: NextPage = () => {
       <SEO {...seoData} />
       <Layout>
         <Hero />
+        <Explore />
+        <Now />
+        <Projects />
+        <Experience />
+        <Principles />
         <About />
         <Skills />
-        <Experience />
-        <Projects />
         <Contact /> 
       </Layout>
     </>

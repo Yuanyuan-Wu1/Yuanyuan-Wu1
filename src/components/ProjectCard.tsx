@@ -14,6 +14,10 @@ interface ProjectCardProps extends MotionProps {
   video?: string;
   videoUrl?: string;
   tags: string[];
+  friction?: string;
+  system?: string;
+  mechanism?: string;
+  note?: string;
   variants?: Variants;
   initial?: string;
   whileInView?: string;
@@ -29,6 +33,10 @@ const ProjectCard = ({
   video,
   videoUrl,
   tags,
+  friction,
+  system,
+  mechanism,
+  note,
   variants,
   initial,
   whileInView,
@@ -49,14 +57,14 @@ const ProjectCard = ({
       initial={initial}
       whileInView={whileInView}
       custom={custom}
-      className="w-full max-w-[380px] h-full"
+      className="w-full max-w-[420px] h-full"
       onHoverStart={() => setIsHovered(true)}
       onHoverEnd={() => setIsHovered(false)}
     >
       <div className="group bg-white dark:bg-gray-900 rounded-xl shadow-lg dark:shadow-2xl border border-gray-200 dark:border-gray-700 overflow-hidden transition-all duration-300 hover:shadow-xl hover:scale-[1.02] h-full flex flex-col">
         
         {/* Media Section */}
-        <div className="relative overflow-hidden bg-gray-100 dark:bg-gray-800">
+        <div className="relative overflow-hidden bg-gray-100 dark:bg-gray-800 min-h-[3rem]">
           {(video || videoUrl) ? (
             video ? (
               <video
@@ -104,21 +112,41 @@ const ProjectCard = ({
             {name}
           </h3>
 
+          {/* Case study */}
+          {(friction || system || mechanism) && (
+            <dl className="mb-4 space-y-3 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+              {friction && (
+                <div>
+                  <dt className="font-mono text-xs uppercase text-accent">Friction</dt>
+                  <dd>{friction}</dd>
+                </div>
+              )}
+              {system && (
+                <div>
+                  <dt className="font-mono text-xs uppercase text-accent">System</dt>
+                  <dd>{system}</dd>
+                </div>
+              )}
+              {mechanism && (
+                <div>
+                  <dt className="font-mono text-xs uppercase text-accent">Mechanism</dt>
+                  <dd>{mechanism}</dd>
+                </div>
+              )}
+              {note && <p className="text-xs italic">{note}</p>}
+            </dl>
+          )}
+
           {/* Tags */}
-          <div className="flex flex-wrap gap-2 mb-4 flex-1">
-            {tags.slice(0, 4).map((tag) => (
+          <div className="flex flex-wrap content-start items-start gap-1.5 mt-auto mb-5">
+            {tags.map((tag) => (
               <span
                 key={tag}
-                className="px-3 py-1 text-xs font-medium bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full border border-gray-200 dark:border-gray-600 transition-all duration-200 hover:border-accent hover:text-accent hover:bg-accent/5"
+                className="px-2.5 py-0.5 text-xs font-medium leading-5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full border border-gray-200 dark:border-gray-600 transition-colors duration-200 hover:border-accent hover:text-accent"
               >
                 {tag}
               </span>
             ))}
-            {tags.length > 4 && (
-              <span className="px-3 py-1 text-xs font-medium bg-accent/10 text-accent rounded-full">
-                +{tags.length - 4} more
-              </span>
-            )}
           </div>
 
           {/* Action Buttons */}
